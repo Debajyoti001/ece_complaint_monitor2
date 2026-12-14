@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Complaint Monitor</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>⚡ Electricity Complaint Monitor</h1>
+            <p>Manage and monitor customer electricity complaints</p>
+        </header>
+
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Complaints</h3>
+                <h2 id="totalComplaints">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Unresolved</h3>
+                <h2 id="unresolvedComplaints">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <h2 id="resolvedComplaints">0</h2>
+            </div>
+
+        </section>
+
+        <section class="complaint-section">
+
+            <h2>Customer Complaints</h2>
+
+            <div class="table-container">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Consumer Name</th>
+                            <th>Complaint Type</th>
+                            <th>Status</th>
+                            <th>Created At</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="complaintTable">
+                        <tr>
+                            <td colspan="6">Loading complaints...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+            <p class="warning">
+                🔴 Red rows indicate unresolved complaints older than 72 hours.
+            </p>
+
+        </section>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+</body>
+</html>
